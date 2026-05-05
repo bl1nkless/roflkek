@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Голубиные Вести — Ежедневная шуточная газета</title>
+    <meta name="description" content="Голубиные Вести — самый честный (почти) юмористический новостной портал. Сенсации, расследования, мнения экспертов-голубей.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Breaking News Ticker -->
+    <div class="ticker-wrap" id="ticker">
+        <div class="ticker-content">
+            <span class="ticker-badge">МОЛНИЯ</span>
+            <span class="ticker-item">🕊️ Голуби снова захватили центральную площадь — подробности в нашем расследовании</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">🍌 БАНАНОВАЯ РЕВОЛЮЦИЯ: голуби вооружились фруктами и идут на площадь</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">⚽ Pigeon Premier League: «Крыло» разгромило «Хвост Юнайтед» со счётом 3:0</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">👗 Pigeon Fashion Week: голубка в золотом платье покорила подиум</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">💪 SWOLY BIRD: качок-голубь поднял штангу из батонов и побил мировой рекорд</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">🔍 Детектив-голубь раскрыл кражу крошек у фонтана — подозреваемый воробей задержан</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">🍞 Голубь Пьер получил 3 «Мишленовских пера» за свои багеты</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">🕊️ Голуби снова захватили центральную площадь — подробности в нашем расследовании</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">🍌 БАНАНОВАЯ РЕВОЛЮЦИЯ: голуби вооружились фруктами и идут на площадь</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">⚽ Pigeon Premier League: «Крыло» разгромило «Хвост Юнайтед» со счётом 3:0</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="header-top">
+            <div class="header-top-inner">
+                <span class="header-motto">★★ Правда? Почти. Юмор? Всегда! ★★</span>
+                <div class="header-meta">
+                    <span class="header-date" id="current-date"></span>
+                    <span class="header-edition">Выпуск №127</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="header-main-inner">
+                <h1 class="site-title" id="site-title">
+                    <span class="title-icon">🕊️</span>
+                    ГОЛУБИНЫЕ ВЕСТИ
+                    <span class="title-icon">🕊️</span>
+                </h1>
+                <p class="site-subtitle">Ежедневная шуточная газета</p>
+            </div>
+        </div>
+        <nav class="main-nav" id="main-nav">
+            <div class="nav-inner">
+                <button class="nav-burger" id="nav-burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#" class="nav-link active" data-section="main">🏠 Главная</a></li>
+                    <li><a href="#" class="nav-link" data-section="investigations">🔍 Расследования</a></li>
+                    <li><a href="#" class="nav-link" data-section="opinions">💬 Мнения</a></li>
+                    <li><a href="#" class="nav-link" data-section="culture">🎭 Культура</a></li>
+                    <li><a href="#" class="nav-link" data-section="sport">⚽ Спорт</a></li>
+                    <li><a href="#" class="nav-link" data-section="food">🍽️ Еда</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <button class="search-toggle" id="search-toggle" aria-label="Поиск">🔍</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-overlay-inner">
+            <input type="text" class="search-input" id="search-input" placeholder="Искать новости о голубях..." autocomplete="off">
+            <button class="search-close" id="search-close">✕</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero / Main Story -->
+        <section class="hero-section" id="hero-section">
+            <article class="hero-card" id="hero-card">
+                <div class="hero-image-wrap">
+                    <img src="unnamed.png" alt="Фото дня: Сенсация!" class="hero-image" id="hero-img">
+                    <div class="hero-badge">СЕНСАЦИЯ</div>
+                    <div class="hero-photo-credit">Фото дня: реакция на новость о голубях</div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-category">Экстренные новости</div>
+                    <h2 class="hero-title">Голуби опять оказались самыми хитрыми!</h2>
+                    <p class="hero-excerpt">Жители города в шутку признают: у пернатых отличная стратегия, особенно рядом с булочной. Очевидцы сообщают о масштабной операции по захвату крошек. Наш корреспондент был на месте событий и чудом успел сделать фото.</p>
+                    <div class="hero-meta">
+                        <span class="hero-author">
+                            <span class="author-avatar">🕊️</span>
+                            Голубь-Корреспондент
+                        </span>
+                        <span class="hero-time" id="hero-time">5 минут назад</span>
+                        <span class="hero-views">👁️ 14.2K</span>
+                    </div>
+                    <button class="hero-read-btn" id="hero-read-btn">Читать полностью →</button>
+                </div>
+            </article>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats-bar">
+            <div class="stats-inner">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="127">0</span>
+                    <span class="stat-label">выпусков</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4891">0</span>
+                    <span class="stat-label">голубей на учёте</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="52">0</span>
+                    <span class="stat-label">расследований</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99">0</span>
+                    <span class="stat-label">% честности</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Grid -->
+        <section class="news-grid-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-icon">📰</span>
+                    Свежие новости
+                </h2>
+                <div class="section-filters">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="hot">🔥 Горячее</button>
+                    <button class="filter-btn" data-filter="new">🆕 Новое</button>
+                    <button class="filter-btn" data-filter="popular">⭐ Популярное</button>
+                </div>
+            </div>
+
+            <div class="news-grid" id="news-grid">
+                <!-- Card 1 -->
+                <article class="news-card news-card--large" data-category="hot" id="card-1">
+                    <div class="card-image-wrap">
+                        <img src="image.png" alt="Банановый скандал" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--red">ЭКСКЛЮЗИВ</span>
+                        <div class="card-overlay">
+                            <span class="card-read-time">3 мин</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Расследования</span>
+                        <h3 class="card-title">Банановый скандал потряс город: фрукт оказался подозрительно идеальным</h3>
+                        <p class="card-excerpt">Местная жительница обнаружила банан невероятной формы. Эксперты-голуби утверждают: это может быть знак.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Перо Острое</span>
+                            <span class="card-date">Сегодня, 14:30</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">342</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">128</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">89</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="news-card" data-category="hot" id="card-2">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_detective.png" alt="Голубь-детектив" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--blue">ДЕТЕКТИВ</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Криминал</span>
+                        <h3 class="card-title">Детектив-голубь раскрыл кражу крошек у фонтана</h3>
+                        <p class="card-excerpt">Знаменитый сыщик в монокле вышел на след банды воробьёв.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Шерлок Курлык</span>
+                            <span class="card-date">Сегодня, 12:15</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">567</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">234</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">156</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="news-card" data-category="new" id="card-3">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_anchor.png" alt="Вечерний выпуск" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--purple">LIVE</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Медиа</span>
+                        <h3 class="card-title">PNN запускает вечерний выпуск новостей с Артуром Флайтом</h3>
+                        <p class="card-excerpt">Pigeon News Network расширяет редакцию. Ведущий обещает «только правду и крошки».</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Пресс-служба PNN</span>
+                            <span class="card-date">Сегодня, 11:00</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">891</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">445</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">312</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="news-card" data-category="popular" id="card-4">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_meeting.png" alt="Тайное собрание" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--orange">СЕКРЕТНО</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Политика</span>
+                        <h3 class="card-title">Тайное совещание в парке: голуби обсуждают план захвата скамейки №7</h3>
+                        <p class="card-excerpt">Наш фотограф сумел запечатлеть секретное заседание. Босс в очках руководит операцией.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Агент Клюв</span>
+                            <span class="card-date">Сегодня, 09:45</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">1.2K</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">678</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">432</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="news-card" data-category="new" id="card-5">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_chef.png" alt="Голубь-повар" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--green">ГУРМЭ</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Гастрономия</span>
+                        <h3 class="card-title">Голубь Пьер открыл булочную в Париже — бывший шпион стал шеф-поваром</h3>
+                        <p class="card-excerpt">Бывший секретный агент сменил профессию. Его багеты уже получили три «Мишленовских пера».</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Жан-Клод Крылов</span>
+                            <span class="card-date">Сегодня, 08:20</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">756</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">389</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">267</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6: Banana Revolution -->
+                <article class="news-card news-card--large" data-category="hot" id="card-6">
+                    <div class="card-image-wrap">
+                        <img src="banana_weapon.png" alt="Банановая революция" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--red">⚔️ РЕВОЛЮЦИЯ</span>
+                        <div class="card-overlay">
+                            <span class="card-read-time">5 мин</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Военные действия</span>
+                        <h3 class="card-title">БАНАНОВАЯ РЕВОЛЮЦИЯ: голуби вооружились фруктами и пошли на площадь!</h3>
+                        <p class="card-excerpt">Генерал Клюв поднял стаю на восстание. Лидер в каске размахивает бананом-мечом и кричит «За крошки!». Полиция в растерянности. Горожане снимают на телефоны и не могут перестать смеяться.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Военкор Пёрышкин</span>
+                            <span class="card-date">Сегодня, 16:45</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">2.1K</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">987</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">654</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 7: Pigeon Sports -->
+                <article class="news-card" data-category="popular" id="card-7">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_sports.png" alt="Голубиный футбол" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--green">⚽ СПОРТ</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Спорт</span>
+                        <h3 class="card-title">Pigeon Premier League: «Крыло» разгромило «Хвост Юнайтед» в финале на скамейке</h3>
+                        <p class="card-excerpt">Вратарь «Хвоста» пропустил крошку-мяч между лапок. Фанаты в шарфиках устроили овацию. Трансляция собрала рекордные 50 000 чириканий.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Спортком Крылов</span>
+                            <span class="card-date">Сегодня, 15:30</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">1.8K</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">723</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">501</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 8: Fashion Week -->
+                <article class="news-card" data-category="new" id="card-8">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_fashion.png" alt="Голубиная мода" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--purple">👗 ГЛАМУР</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Культура</span>
+                        <h3 class="card-title">Pigeon Fashion Week: голубка в золотом платье затмила всех на крыше!</h3>
+                        <p class="card-excerpt">Rooftop Glamour Week собрал 500 моделей-голубей. Главный хит сезона — смокинг с цилиндром. Папарацци-голуби дрались за лучший кадр.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Анна Виндтур</span>
+                            <span class="card-date">Сегодня, 13:00</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">1.5K</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">612</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">445</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 9: Gym Pigeon -->
+                <article class="news-card" data-category="popular" id="card-9">
+                    <div class="card-image-wrap">
+                        <img src="pigeon_gym.png" alt="Голубь-качок" class="card-image" loading="lazy">
+                        <span class="card-badge card-badge--orange">💪 ФИТНЕС</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Спорт</span>
+                        <h3 class="card-title">SWOLY BIRD: голубь-качок поднял штангу из батонов и стал легендой спортзала</h3>
+                        <p class="card-excerpt">«No Crumbs No Glory» — девиз нового чемпиона. Зеркало в зале треснуло от его мощи. Другие голуби в шоке записываются на тренировки.</p>
+                        <div class="card-footer">
+                            <span class="card-author">✍️ Фитнес-гуру Перолд</span>
+                            <span class="card-date">Сегодня, 07:00</span>
+                        </div>
+                        <div class="card-reactions">
+                            <button class="reaction-btn" data-reaction="like"><span>😂</span> <span class="reaction-count">2.4K</span></button>
+                            <button class="reaction-btn" data-reaction="pigeon"><span>🕊️</span> <span class="reaction-count">1.1K</span></button>
+                            <button class="reaction-btn" data-reaction="fire"><span>🔥</span> <span class="reaction-count">876</span></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Quote / Expert Section -->
+        <section class="expert-section">
+            <div class="expert-inner">
+                <div class="expert-header">
+                    <h2 class="section-title"><span class="section-icon">🎤</span> Мнение эксперта</h2>
+                </div>
+                <div class="expert-card" id="expert-card">
+                    <div class="expert-quote-mark">"</div>
+                    <blockquote class="expert-quote">
+                        Если у кого-то и есть секретный план, то у голубей. Мы просто притворяемся, что клюём крошки. На самом деле мы анализируем геополитическую обстановку.
+                    </blockquote>
+                    <div class="expert-info">
+                        <div class="expert-avatar">🕊️</div>
+                        <div>
+                            <div class="expert-name">Профессор Курлыкин</div>
+                            <div class="expert-title">Главный орнитолог-аналитик, PhD (Pigeon Higher Degree)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Poll -->
+        <section class="poll-section">
+            <div class="poll-inner">
+                <h2 class="section-title"><span class="section-icon">📊</span> Опрос дня</h2>
+                <div class="poll-card" id="poll-card">
+                    <h3 class="poll-question">Кто на самом деле управляет городом?</h3>
+                    <div class="poll-options" id="poll-options">
+                        <button class="poll-option" data-vote="pigeons" id="poll-opt-1">
+                            <span class="poll-option-text">🕊️ Голуби (очевидно)</span>
+                            <div class="poll-bar"><div class="poll-bar-fill" data-percent="68"></div></div>
+                            <span class="poll-percent">68%</span>
+                        </button>
+                        <button class="poll-option" data-vote="cats" id="poll-opt-2">
+                            <span class="poll-option-text">🐱 Коты (тайно)</span>
+                            <div class="poll-bar"><div class="poll-bar-fill" data-percent="18"></div></div>
+                            <span class="poll-percent">18%</span>
+                        </button>
+                        <button class="poll-option" data-vote="humans" id="poll-opt-3">
+                            <span class="poll-option-text">👤 Люди (маловероятно)</span>
+                            <div class="poll-bar"><div class="poll-bar-fill" data-percent="9"></div></div>
+                            <span class="poll-percent">9%</span>
+                        </button>
+                        <button class="poll-option" data-vote="bananas" id="poll-opt-4">
+                            <span class="poll-option-text">🍌 Бананы (нельзя исключать)</span>
+                            <div class="poll-bar"><div class="poll-bar-fill" data-percent="5"></div></div>
+                            <span class="poll-percent">5%</span>
+                        </button>
+                    </div>
+                    <p class="poll-total">Проголосовало: <span id="poll-total-count">14 891</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sidebar-style: Weather + Trending -->
+        <section class="info-panels">
+            <div class="info-panels-inner">
+                <!-- Weather Widget -->
+                <div class="info-panel weather-panel" id="weather-panel">
+                    <h3 class="panel-title">🌤️ Погода для голубей</h3>
+                    <div class="weather-main">
+                        <div class="weather-temp">+19°</div>
+                        <div class="weather-desc">Идеально для полётов и охоты за крошками</div>
+                    </div>
+                    <div class="weather-details">
+                        <div class="weather-detail">
+                            <span class="weather-detail-label">Ветер</span>
+                            <span class="weather-detail-value">Попутный 💨</span>
+                        </div>
+                        <div class="weather-detail">
+                            <span class="weather-detail-label">Крошки</span>
+                            <span class="weather-detail-value">Много ⭐</span>
+                        </div>
+                        <div class="weather-detail">
+                            <span class="weather-detail-label">Коты</span>
+                            <span class="weather-detail-value">Спят 😴</span>
+                        </div>
+                        <div class="weather-detail">
+                            <span class="weather-detail-label">Прогноз</span>
+                            <span class="weather-detail-value">Отлично 🎯</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trending -->
+                <div class="info-panel trending-panel" id="trending-panel">
+                    <h3 class="panel-title">🔥 Тренды</h3>
+                    <ol class="trending-list">
+                        <li class="trending-item">
+                            <span class="trending-rank">1</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#БанановаяРеволюция</span>
+                                <span class="trending-posts">45.2K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">2</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#SwolyBird</span>
+                                <span class="trending-posts">31.8K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">3</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#PigeonPremierLeague</span>
+                                <span class="trending-posts">27.5K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">4</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#NoCrumbsNoGlory</span>
+                                <span class="trending-posts">19.3K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">5</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#PigeonFashionWeek</span>
+                                <span class="trending-posts">14.7K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">6</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#ГолубиныйЗаговор</span>
+                                <span class="trending-posts">12.1K постов</span>
+                            </div>
+                        </li>
+                        <li class="trending-item">
+                            <span class="trending-rank">7</span>
+                            <div class="trending-text">
+                                <span class="trending-topic">#ЗаКрошки</span>
+                                <span class="trending-posts">8.9K постов</span>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section" id="newsletter-section">
+            <div class="newsletter-inner">
+                <div class="newsletter-content">
+                    <span class="newsletter-icon">📬</span>
+                    <h2 class="newsletter-title">Подпишись на голубиную рассылку!</h2>
+                    <p class="newsletter-desc">Получай свежие крошки новостей прямо на почту. Обещаем не спамить. (Ну, почти.)</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" class="newsletter-input" id="newsletter-input" placeholder="pigeon@mail.ru" required>
+                        <button type="submit" class="newsletter-btn" id="newsletter-btn">
+                            <span class="btn-text">Подписаться</span>
+                            <span class="btn-icon">🕊️</span>
+                        </button>
+                    </form>
+                    <p class="newsletter-note" id="newsletter-note"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3 class="footer-logo">🕊️ Голубиные Вести</h3>
+                <p class="footer-tagline">Правда? Почти. Юмор? Всегда!</p>
+            </div>
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Рубрики</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Расследования</a></li>
+                        <li><a href="#">Мнения</a></li>
+                        <li><a href="#">Культура</a></li>
+                        <li><a href="#">Спорт</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Редакция</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Соцсети</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter/X</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Голубиные Вести. Все права защищены голубями. Любое воспроизведение материалов без согласия стаи карается недовольным курлыканьем.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Наверх">
+        <span>↑</span>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">🕊️</span>
+        <span class="toast-text" id="toast-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
